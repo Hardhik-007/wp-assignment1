@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduVibe | E-Learning India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">Edu<span>Vibe</span></h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#courses">COURSES</a></li>
+                    <li><a href="#auth-section">JOIN US</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </div>
+            <div class="search">
+                <input class="srch" type="search" placeholder="Search Courses">
+                <a href="#"><button class="btn">Search</button></a>
+            </div>
+        </div>
+
+        <div class="content" id="home">
+            <h1>Elevate Your <span>Career</span> <br>With Expert Mentors</h1>
+            <p class="par">Access high-quality courses designed by top industry professionals in India.<br> 
+            Start learning today and join a community of over 10,000+ successful students.</p>
+            <button class="cn"><a href="#courses">EXPLORE COURSES</a></button>
+        </div>
+    </div>
+
+    <div class="section-container" id="courses">
+        <h1 class="title">Our <span>Courses</span></h1>
+        
+        <div class="course-card">
+            <div class="course-img">
+                <img src="webdev.jpg" alt="Web Dev">
+            </div>
+            <h3>Full Stack Web Dev</h3>
+            <p>Instructor: <strong>Prof. Rajesh Kumar</strong></p>
+            <p class="rating">Rating: ★★★★☆ (4.8)</p>
+            <p class="price">₹2,499</p>
+            <button class="cn" onclick="showDetails('Full Stack Web Dev', 'Master HTML, CSS, JS, Node.js and React.', '12 Weeks')">Details</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-img">
+                <img src="ds.jpg" alt="Data Science">
+            </div>
+            <h3>Data Science with Python</h3>
+            <p>Instructor: <strong>Ananya Sharma</strong></p>
+            <p class="rating">Rating: ★★★★★ (4.9)</p>
+            <p class="price">₹3,999</p>
+            <button class="cn" onclick="showDetails('Data Science with Python', 'Learn Data Analysis, Visualization, and ML.', '16 Weeks')">Details</button>
+        </div>
+        <div class="course-card">
+            <div class="course-img">
+                <img src="uiux.png" alt="UI UX">
+            </div>
+            <h3>Advanced UI/UX Design</h3>
+            <p>Instructor: <strong>Vikram Aditya</strong></p>
+            <p class="rating">Rating: ★★★★☆ (4.7)</p>
+            <p class="price">₹1,999</p>
+            <button class="cn" onclick="showDetails('Advanced UI/UX Design', 'Master Figma, Adobe XD and User Research.', '8 Weeks')">Details</button>
+        </div>
+    </div>
+
+    <div class="section-container" id="auth-section">
+        <h1 class="title">Join Our <span>Community</span></h1>
+        
+        <div class="auth-box left-box">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="email" id="logEmail" placeholder="Enter Registered Email">
+                <input type="password" id="logPass" placeholder="Enter Password">
+                <button type="submit" class="btnn">Login</button>
+            </form>
+            <p class="liw">Or login with</p>
+            <div class="icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+            </div>
+        </div>
+
+        <div class="auth-box right-box">
+            <h2>Register</h2>
+            <form id="regForm">
+                <input type="text" id="regName" placeholder="Enter Full Name">
+                <input type="email" id="regEmail" placeholder="Enter Email Address">
+                <input type="password" id="regPass" placeholder="Create Password">
+                <input type="password" id="regConfirm" placeholder="Confirm Password">
+                <button type="submit" class="btnn">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="section-container" id="contact">
+        <h1 class="title">Contact <span>Us</span></h1>
+        <div class="contact-info">
+            <p><strong><ion-icon name="location-outline"></ion-icon> Address:</strong> Hitech City, Hyderabad, India</p>
+            <p><strong><ion-icon name="mail-outline"></ion-icon> Email:</strong> support@eduvibe.in</p>
+            <p><strong><ion-icon name="call-outline"></ion-icon> Phone:</strong> +91 99777 99777</p>
+        </div>
+        <div class="contact-form">
+            <form id="contactForm">
+                <input type="text" placeholder="Subject of Inquiry">
+                <textarea placeholder="Write your message here..." rows="5"></textarea>
+                <button type="submit" class="btnn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="details-overlay" id="detailsBox">
+        <div class="details-content">
+            <h2 id="det-title">Course Title</h2>
+            <p id="det-desc">Course Description goes here.</p>
+            <p><strong>Duration:</strong> <span id="det-dur"></span></p>
+            <p><strong>Curriculum:</strong> Video Lessons, Quiz, Final Project</p>
+            <button class="btnn" style="background:#06b6d4">Enroll Now</button>
+            <button class="btnn" style="background:#fff; color:#000" onclick="hideDetails()">Close</button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

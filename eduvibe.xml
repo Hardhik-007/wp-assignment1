@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eLearningPlatform xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+                   xsi:noNamespaceSchemaLocation="eduvibe.xsd">
+    
+    <courses>
+
+        <course id="C001">
+            <title>Full Stack Web Development</title>
+            <instructor>Prof. Rajesh Kumar</instructor>
+            <price currency="INR">2499</price>
+            <rating>4.8</rating>
+            <duration>12 Weeks</duration>
+            <description>Master HTML, CSS, JS, Node.js and React from scratch.</description>
+        </course>
+
+        <course id="C002">
+            <title>Data Science with Python</title>
+            <instructor>Ananya Sharma</instructor>
+            <price currency="INR">3999</price>
+            <rating>4.9</rating>
+            <duration>16 Weeks</duration>
+            <description>Learn Data Analysis, Visualization, and Machine Learning algorithms.</description>
+        </course>
+
+        <course id="C003">
+            <title>Advanced UI/UX Design</title>
+            <instructor>Vikram Aditya</instructor>
+            <price currency="INR">1999</price>
+            <rating>4.7</rating>
+            <duration>8 Weeks</duration>
+            <description>Master Figma, Adobe XD, and User Research principles for modern apps.</description>
+        </course>
+    </courses>
+
+    <contactInfo>
+        <address>Hitech City, Hyderabad, India</address>
+        <email>support@eduvibe.in</email>
+        <phone>+91 99777 99777</phone>
+    </contactInfo>
+    
+</eLearningPlatform>
