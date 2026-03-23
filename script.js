@@ -9,7 +9,10 @@ function showDetails(title, desc, dur) {
 function hideDetails() {
     document.getElementById('detailsBox').style.display = 'none';
 }
-
+function enrollCourse() {
+    var course = document.getElementById("det-title").innerText;
+    alert("🎉 Successfully enrolled in " + course);
+}
 document.getElementById('regForm').addEventListener('submit', function(e) {
     e.preventDefault();
     
